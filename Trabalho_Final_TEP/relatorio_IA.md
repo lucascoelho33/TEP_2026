@@ -2,13 +2,13 @@
 
 **Projeto:** Pedra Mole Bus
 **Autor:** [Lucas Coelho Carvalho]
-**Data:** [Data de hoje, ex: 05/12/2026]
+**Data:** [Data de hoje, ex: 09/12/2026]
 
 ## 1. Contexto e Objetivo
 Este relatório tem como objetivo documentar o experimento comparativo do uso de Inteligência Artificial (IA) no desenvolvimento do projeto Pedra Mole Bus. O foco foi avaliar em quais tarefas a IA foi eficiente e onde a intervenção humana foi estritamente necessária para garantir a qualidade e a aderência ao escopo.
 
 ## 2. Condições do Experimento
-*   **Ferramenta de IA utilizada:** [Ex: ChatGPT (GPT-4) / DeepSeek / Gemini]
+*   **Ferramenta de IA utilizada:** [Ex: DeepSeek]
 *   **Tarefa Avaliada:** Criação da lógica de carregamento e exibição dos dados do arquivo `horarios.json` no front-end, além da estilização básica (CSS).
 *   **Condição A (Com IA):** Solicitar à IA a geração do código JavaScript (função `fetch`) e do CSS para layout mobile.
 *   **Condição B (Sem IA / Humano):** Revisão manual do código gerado, testes no navegador e correção de falhas de segurança/escopo.
@@ -26,7 +26,7 @@ Este relatório tem como objetivo documentar o experimento comparativo do uso de
 **O que a IA fez bem:** A IA foi excelente para gerar a estrutura inicial do CSS (cores, flexbox, responsividade) e para criar o esqueleto da função `fetch`. Isso poupou tempo de "tentativa e erro" na estilização.
 
 **O que a IA fez errado (e como corrigimos):**
-1. **Fuga de Escopo:** A IA tentou sugerir integrações complexas com APIs de GPS. Tivemos que intervir e forçar o uso de um arquivo JSON estático.
+1. **Fuga de Escopo:** A IA tentou sugerir integrações complexas com APIs de GPS. Tive que intervir e forçar o uso de um arquivo JSON estático.
 2. **Falta de Contexto:** A IA não sabia que o projeto era para uma disciplina e precisava de dados fictícios. Ela gerou exemplos com dados genéricos que não batiam com as linhas reais do bairro (501, 502, 518, 521).
 
 ## 5. Limites da Comparação
