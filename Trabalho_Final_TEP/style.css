@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #0056b3;
+    margin: 0;
+}
+
+header p {
+    color: #666;
+    margin: 5px 0 0 0;
+}
+
+.linha {
+    background: white;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.linha h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.2em;
+    color: #0056b3;
+}
+
+.horarios {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.horario {
+    background: #e0e0e0;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
