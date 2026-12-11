@@ -16,7 +16,7 @@ Moradores do bairro Pedra Mole precisam consultar os horários dos ônibus de fo
 Os números das linhas (501, 502, 518, 521) são reais e correspondem ao bairro Pedra Mole. No entanto, os horários exibidos no arquivo `horarios.json` são fictícios e foram criados apenas para fins de demonstração. Nenhum dado pessoal (nomes, CPF, senhas, placas) foi utilizado.
 
 ## Uso de IA
-- Ferramenta usada: ChatGPT.
+- Ferramenta usada: DeepSeek.
 - Tarefa: Geração do layout CSS e da lógica de carregamento do JSON.
 - Revisão: A IA gerou um código que tentava acessar dados de uma API externa; eu corrigi para usar um arquivo local conforme o escopo. As diretrizes estão no `AGENTS.md`.
 
